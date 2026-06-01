@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "finbert-ai-detector"
-version = "0.1.0"
+version = "0.1.1"
 description = "A Python package to detect AI-generated text in financial documents using the msperlin/finbert-ai-detector model."
 readme = "README.md"
 authors = [
@@ -35,7 +35,7 @@ classifiers = [
 [project.urls]
 "Homepage" = "https://huggingface.co/msperlin/finbert-ai-detector"
 "Bug Tracker" = "https://huggingface.co/msperlin/finbert-ai-detector/discussions"
-"Research Paper" = "https://ssrn.com/abstract=6108946"
+"Research Paper" = "https://doi.org/10.1016/j.frl.2026.110161"
 
 [project.optional-dependencies]
 dev = [

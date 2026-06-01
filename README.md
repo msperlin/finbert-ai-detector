@@ -5,7 +5,7 @@ This is an easy-to-use Python package for the [msperlin/finbert-ai-detector](htt
 The model is designed specifically to detect AI-generated text in financial documents, such as corporate annual reports (e.g., 10-K filings). It is fine-tuned from `yiyanghkust/finbert-pretrain`.
 
 The model is used in the working paper:
-> Perlin, Marcelo and Foguesatto, Cristian and Karagrigoriou Galanos, Aliki and Affonso, Felipe, The use of AI in 10-K Filings: An Empirical Analysis of S&P 500 Reports (January 21, 2026). Available at SSRN: [https://ssrn.com/abstract=6108946](https://ssrn.com/abstract=6108946) or [http://dx.doi.org/10.2139/ssrn.6108946](http://dx.doi.org/10.2139/ssrn.6108946)
+> [Perlin, M. S., Foguesatto, C. R., Galanos, A. K., & Affonso, F. (2026). The use of AI in 10-K filings: An empirical analysis. Finance Research Letters.](https://doi.org/10.1016/j.frl.2026.110161)
 
 ## Features
 - **GPU automatically supported:** CUDA and Apple Silicon (MPS) are fully supported if available.
